@@ -1,0 +1,34 @@
+audience:
+  - breaker
+  - builder
+community:
+  - name: istg
+    platform: slack
+    url: https://owasp.slack.com/archives/C05QA92T1JP
+    description: Channel for IoT Security Testing Guide discussions and updates. For issues, please file in GitHub <https://github.com/OWASP/owasp-istg>
+leaders:
+  - name: Luca Pascal Rotsch
+    email: luca.pascalrotsch@owasp.org
+    github: rockhoppersec
+  - name: Aaron Guzman
+    email: aaron.guzman@owasp.org
+    github: scriptingxss
+level: 2
+license:
+  - CC-BY-SA-4.0
+name: OWASP IoT Security Testing Guide
+pitch: The OWASP IoT Security Testing Guide provides a comprehensive methodology for penetration tests in the IoT field.
+repositories:
+  - name: www-project-iot-security-testing-guide
+    url: https://github.com/OWASP/www-project-iot-security-testing-guide
+    description: OWASP IoT Security Testing Guide site repository
+  - name: owasp-istg
+    url: https://github.com/OWASP/owasp-istg
+    description: The IoT Security Testing Guide (ISTG) provides a comprehensive methodology for penetration tests in the IoT field, offering flexibility
+      to adapt innovations, and developments in the IoT market while still ensuring comparability of test results.
+tags:
+  - istg
+  - custom-tag-1
+  - custom-tag-2
+type: documentation
+website: https://owasp.org/www-project-iot-security-testing-guide
